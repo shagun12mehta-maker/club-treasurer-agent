@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="VaultPal Club Treasurer Agent Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#bg)"/>
+  <path d="M60 18 L94 31 V58 C94 80 79 96 60 104 C41 96 26 80 26 58 V31 Z" fill="none" stroke="url(#shield)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M44 43 H76 M44 54 H76 M58 43 C67 43 71 48 71 54 C71 61 65 65 56 65 H48 L71 84" fill="none" stroke="#f8fafc" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="88" cy="88" r="14" fill="#10b981" stroke="#0f172a" stroke-width="3"/>
+  <path d="M82 88 L86.5 92.5 L94.5 83.5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
